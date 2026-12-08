@@ -19,7 +19,7 @@ jobs:
           curl -fsS -o /dev/null \
             -H "apikey: $SUPABASE_KEY" \
             -H "Authorization: Bearer $SUPABASE_KEY" \
-            "https://dsczdysuxsqgyivqyatj.supabase.co/rest/v1/SUA_TABELA?select=*&limit=1"
+            "https://dsczdysuxsqgyivqyatj.supabase.co/rest/v1/empresas?select=id&limit=1"
 
       - name: Manter o workflow ativo
         env:
